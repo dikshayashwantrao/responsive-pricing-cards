@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #17233c;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #142b50;
+}
+
+header p {
+    color: #68758a;
+    font-size: 17px;
+}
+
+.billing {
+    display: inline-flex;
+    background: white;
+    padding: 6px;
+    border-radius: 30px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.billing button {
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    background: transparent;
+    cursor: pointer;
+    font-size: 15px;
+    color: #263650;
+    transition: 0.3s;
+}
+
+.billing button.active {
+    background: #1765d1;
+    color: white;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    position: relative;
+    border: 1px solid #e3e9f2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(23, 101, 209, 0.15);
+}
+
+.card h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #7b8798;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    font-size: 35px;
+    color: #1765d1;
+    margin-bottom: 25px;
+}
+
+.card small {
+    font-size: 14px;
+    color: #7b8798;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.card li {
+    padding: 12px;
+    border-bottom: 1px solid #edf0f5;
+    color: #536176;
+}
+
+.choose {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #1765d1;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choose:hover {
+    background: #104b9e;
+    transform: scale(1.04);
+}
+
+.popular {
+    border: 2px solid #1765d1;
+}
+
+.badge {
+    display: inline-block;
+    background: #1765d1;
+    color: white;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.best {
+    background: #e99b25;
+}
+
+@media (max-width: 800px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}

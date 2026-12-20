@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Choose Your Perfect Plan</h1>
+        <p>Simple pricing. Amazing features.</p>
+
+        <div class="billing">
+            <button id="monthlyBtn" class="active">Monthly</button>
+            <button id="yearlyBtn">Yearly</button>
+        </div>
+    </header>
+
+    <main class="pricing-container">
+
+        <section class="card">
+            <h2>Basic</h2>
+            <p>Perfect for beginners</p>
+            <h3><span data-month="199" data-year="1499">₹199</span>
+                <small class="period">/ month</small></h3>
+            <ul>
+                <li>5 Projects</li>
+                <li>Basic Support</li>
+                <li>10 GB Storage</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </section>
+
+        <section class="card popular">
+            <span class="badge">POPULAR</span>
+            <h2>Pro</h2>
+            <p>Best for growing teams</p>
+            <h3><span data-month="399" data-year="2999">₹399</span>
+                <small class="period">/ month</small></h3>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>Priority Support</li>
+                <li>50 GB Storage</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </section>
+
+        <section class="card">
+            <span class="badge best">BEST VALUE</span>
+            <h2>Premium</h2>
+            <p>For professionals</p>
+            <h3><span data-month="699" data-year="4999">₹699</span>
+                <small class="period">/ month</small></h3>
+            <ul>
+                <li>Unlimited Projects</li>
+                <li>24/7 Support</li>
+                <li>200 GB Storage</li>
+            </ul>
+            <button class="choose">Get Started</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
